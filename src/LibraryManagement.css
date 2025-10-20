@@ -1,0 +1,68 @@
+body{
+    background-color:white;
+    color:black;
+  }
+  
+  .library-container { 
+  border: 1px solid black; 
+  padding: 20px; 
+  margin: 20px; 
+  width: 800px; 
+  } 
+  .library-title { 
+  font-size: 24px; 
+  margin-bottom: 15px; 
+  } 
+  .search-input { 
+  background-color:white;
+  width: 95%; 
+  padding: 10px; 
+  margin-bottom: 20px; 
+  font-size: 16px; 
+  border-color:rgb(186, 185, 185);
+  border-width:2px;
+  color:black;
+  
+  } 
+  
+  .add-book-form { 
+  display: flex; 
+    gap: 10px; 
+    margin-bottom: 20px; 
+  } 
+   
+  .input-field { 
+    background-color:rgb(255, 255, 255);
+    padding: 10px; 
+    font-size: 14px; 
+    width: 150px; 
+  } 
+   
+  .add-button { 
+    background-color:rgb(231, 231, 231);
+    padding: 10px 15px; 
+    font-size: 14px; 
+    cursor: pointer; 
+    color:black;
+    border-radius:2px;
+  } 
+   
+  .book-item { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    background-color: #f9f9f9; 
+    padding: 10px; 
+    margin-bottom: 10px; 
+    border-radius: 4px; 
+    border: 1px solid #ddd; 
+  } 
+   
+  .remove-button { 
+    background-color:rgb(231, 231, 231);
+    padding: 6px 10px; 
+    font-size: 12px; 
+    cursor: pointer; 
+    border-radius:2px;
+    color:black;
+  } 
